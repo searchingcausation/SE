@@ -313,3 +313,21 @@ Dasselbe Thema kann unterschiedliche Gestaltungsebenen betreffen. Entscheidend i
 
 > [!abstract] Kerngedanke
 > Architektur, Design und Implementierung betrachten dieselbe Software aus unterschiedlichen Abstraktionsebenen. Übergreifende Prinzipien wie Separation of Concerns, Loose Coupling und High Cohesion helfen auf mehreren Ebenen. Welche Lösungen sinnvoll sind, bestimmen Anforderungen, Qualitätsziele und konkrete Trade-offs – nicht die Anzahl eingesetzter Muster.
+
+### 8.1 Anwendung in der Praxis – relevante Konzepte im Working Memory
+
+Nicht alle Konzepte müssen beim Schreiben von Code gleichzeitig aktiv im Arbeitsgedächtnis gehalten werden. Stattdessen sollten abhängig von der aktuellen Tätigkeit und Gestaltungsebene die jeweils relevanten Prinzipien bewusst angewendet werden.
+
+| Aktuelle Tätigkeit | Relevante Konzepte im Working Memory |
+| --- | --- |
+| **System strukturieren** | Modularisierung, Systemgrenzen, Abhängigkeitsrichtungen |
+| **Neues Modul erstellen** | High Cohesion, Loose Coupling, Information Hiding |
+| **Klasse gestalten** | SOLID, Encapsulation, Composition |
+| **Schnittstelle definieren** | Abstraktion, Interface Segregation, explizite Verträge |
+| **Funktion schreiben** | Single Responsibility, Naming, KISS, DRY |
+| **Code überprüfen** | Lesbarkeit, Robustheit, Testbarkeit, unnötige Komplexität |
+
+Die Zuordnung dient als Orientierung und ist nicht exklusiv. Lokale Entscheidungen können Auswirkungen auf höhere Gestaltungsebenen haben. Prinzipien sollten zudem nicht isoliert maximiert, sondern im Kontext der Anforderungen und ihrer Trade-offs angewendet werden.
+
+> [!tip] Langfristiges Lernziel
+> Konzepte zunächst verstehen, anschließend bewusst anwenden und durch wiederholte Anwendung, Code Reviews und Refactoring internalisieren. Das Ziel ist nicht, alle Prinzipien gleichzeitig im Kopf zu behalten, sondern intuitiv zu erkennen, welche Prinzipien in einer konkreten Situation relevant sind und wie sie gegeneinander abgewogen werden sollten.
